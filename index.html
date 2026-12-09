@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>How to Keep Silhouette and Palette Locked Across 4K Multi-Reference Edits</title>
+  <meta name="description" content="Practical multi-reference 4K image editing workflow on Nano Banana 3.0 with 50 welcome credits and AA-Image-T2I benchmark context."/>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 880px; margin: 36px auto; padding: 0 22px; line-height: 1.66; color: #161b15; background: #f8faf6; }
+    img.cover { width: 100%; border-radius: 14px; border: 1px solid rgba(0,0,0,0.08); margin-bottom: 18px; display: block; }
+    img.evid { width: 100%; border-radius: 10px; border: 1px solid rgba(0,0,0,0.12); margin: 14px 0 6px; display: block; }
+    h1 { font-size: 2.05rem; line-height: 1.18; margin: 0 0 10px; letter-spacing: -0.02em; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 18px; font-family: ui-monospace, monospace; }
+    .tldr { background: #ffffff; border-left: 4px solid #3f6212; padding: 14px 18px; border-radius: 8px; margin-bottom: 24px; box-shadow: 0 2px 10px rgba(0,0,0,0.03); }
+    h2 { margin-top: 30px; border-bottom: 1px solid rgba(0,0,0,0.1); padding-bottom: 6px; font-size: 1.38rem; }
+    h3 { margin-top: 18px; font-size: 1.08rem; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; background: #ffffff; border-radius: 8px; overflow: hidden; }
+    th, td { border: 1px solid rgba(0,0,0,0.1); padding: 10px 12px; text-align: left; vertical-align: top; font-size: 0.94rem; }
+    th { background: rgba(0,0,0,0.04); font-weight: 700; }
+    pre { background: #14171f; color: #e7ecf4; padding: 14px 16px; border-radius: 8px; overflow-x: auto; font-size: 0.86rem; line-height: 1.45; }
+    blockquote { background: #ffffff; border-left: 4px solid #3f6212; padding: 12px 16px; margin: 16px 0; font-family: ui-monospace, monospace; font-size: 0.9rem; }
+    .src { font-size: 0.86rem; color: #64748b; font-style: italic; margin-bottom: 20px; }
+    a { color: #3f6212; font-weight: 600; text-decoration: underline; }
+    hr { border: 0; border-top: 1px solid rgba(0,0,0,0.1); margin: 26px 0; }
+    .bio { margin-top: 32px; padding-top: 16px; border-top: 1px solid rgba(0,0,0,0.12); font-size: 0.92rem; color: #475569; }
+  </style>
+</head>
+<body>
+  <img class="cover" src="cover.png" alt="How to Keep Silhouette and Palette Locked Across 4K Multi-Reference Edits"/>
+  <h1>How to Keep Silhouette and Palette Locked Across 4K Multi-Reference Edits</h1>
+  
+  <div class="meta">Studio Workflow Notes · December 9, 2026</div>
+  <div class="tldr"><strong>TLDR:</strong> To edit a character or product across multiple angles without losing palette or silhouette at 4K, feed locked reference stills into Nano Banana 3.0 before exporting—starting with 50 free welcome credits.</div>
+
+  <p>Multi-angle product edits break down when a model re-imagines lighting and geometry from text alone on every pass.</p>
+  <p>If you have ever tried converting one hero sketch or product shot into a 4K campaign series, you know the failure mode: the second frame drifts in fabric texture, typography kerning, or face proportions. Running multi-reference conditioning inside <a href="https://nanobananasi.com/">Nano Banana 3.0</a> lets you anchor silhouette and palette in any language while switching between Nano Banana, Seedream, Flux, Veo, and Grok in one tab.</p>
+
+  <img class="evid" src="evid0.png" alt="Nano Banana 3.0 online workspace"/>
+  <div class="src">Source: <a href="https://nanobananasi.com/">Nano Banana 3.0 Online Studio</a> (Captured December 9, 2026)</div>
+
+  <hr/>
+  <h2>How Does Nano Banana 3.0 Fit Into Independent Benchmarks?</h2>
+  <p>On the December 2026 <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image">Artificial Analysis Text-to-Image Leaderboard v2.1</a>, Nano Banana 2.1 posts 1170 ±11 Elo across 7,319 blind votes ($33.60 per 1k images), giving teams an audited baseline before testing the 3.0 multi-reference 4K upgrades.</p>
+  <img class="evid" src="evid1.png" alt="Artificial Analysis Text-to-Image Leaderboard v2.1"/>
+  <div class="src">Source: <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image">Artificial Analysis Text-to-Image Leaderboard v2.1</a> (Captured December 9, 2026)</div>
+
+  <hr/>
+  <h2>Credit-Saving Playbook for 4K Multi-Reference Edits</h2>
+  <table>
+    <tr><th>Workflow Step</th><th>Model / Input</th><th>Why It Saves Credits</th></tr>
+    <tr><td><strong>1. Silhouette Lock</strong></td><td>Primary subject still + restraint prompt</td><td>Prevents full-frame background drift before upscale</td></tr>
+    <tr><td><strong>2. Multi-Ref Blend</strong></td><td>Style + palette + product stills</td><td>Eliminates 4–6 trial-and-error text-only rerolls</td></tr>
+    <tr><td><strong>3. Budget Scaling</strong></td><td>Starter Pack ($29.90 / 800 cr) · 2+ = +10%</td><td>Permanent bonus credits never expire between sprints</td></tr>
+  </table>
+  <p><strong>Where it falls short, honestly:</strong> Asking for a 180-degree rear turnaround from a single front-facing still remains unreliable across all diffusion editors; always include a clean side or three-quarter reference frame when rotating subjects.</p>
+
+  <hr/>
+  <h2>Got Any Questions Left?</h2>
+  <h3>Can I test Nano Banana 3.0 before buying a credit pack?</h3>
+  <p>Yes. New sign-ups receive 50 welcome credits plus up to 100 weekly check-in credits directly in the browser workspace.</p>
+  <h3>What happens if I buy two Starter credit packs together?</h3>
+  <p>Purchasing 2 or more units in one order adds +10% permanent bonus credits that never expire.</p>
+
+</body>
+</html>
